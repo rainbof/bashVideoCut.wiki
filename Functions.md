@@ -1,8 +1,13 @@
 All functions are in **bin/** directory
 
-## # Video cutting functions:
-corp_video.shl
-join_videos.shl
+## Video cutting functions:
+### corp_video.shl
+
+`corp_video <input file> <output file> <width> <height>`
+
+### join_videos_nosound.shl
+`join_videos_nosound <output file> <input file> <input file> ...`
+
 join_images_in_folder.shl
 rotate_video.shl
 
